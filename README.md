@@ -14,3 +14,7 @@ Students:
 Open `index.html` in any browser. It is one self-contained file and needs no build step.
 
 Color names follow the visible-light bands on page 2 of the 2025 NYS Reference Tables for Physical Science: Chemistry.
+## Printing a completed lab
+
+The **Print lab report** button (top of the page) asks for the student name, class/period, and teacher, then prints a report: a cover page (section checklist, results summary, signature line) followed by every section with the student’s answers. Choose **Save as PDF** as the printer to submit it online (e.g., Google Classroom). A summary-only option prints just the cover page.
+
